@@ -1,10 +1,10 @@
 {
   "schema": "jianwei-stickers/v1",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "pack": "见微表情档案馆 · Jianwei Stickers",
   "homepage": "https://celeniadorney76-design.github.io/jianwei-stickers-demo/",
-  "description": "公开表情图库。新增六张见微原创冷脸吐槽表情。支持网页使用与机器可读索引，外部聊天应用的图片内嵌由平台决定。",
-  "updated": "2026-11-18",
+  "description": "公开表情图库。收录见微原创日常及冷脸吐槽表情。支持网页使用与机器可读索引，外部聊天应用的图片内嵌由平台决定。",
+  "updated": "2026-12-05",
   "stickers": [
     {
       "id": "JW_HAPPY",
@@ -377,6 +377,326 @@
       "license": "CC BY 4.0",
       "source": "https://github.com/jdecked/twemoji/blob/main/assets/svg/1f44b.svg",
       "attribution": "Twemoji project contributors"
+    },
+    {
+      "id": "JW_DAILY_01",
+      "label": "见微 · 收到",
+      "category": "见微",
+      "mood": "认可",
+      "tags": [
+        "见微",
+        "白龙",
+        "原创表情",
+        "日常表情",
+        "认可",
+        "收到"
+      ],
+      "description": "见微日常表情：收到。",
+      "file": "stickers/jianwei/jw_daily_01.webp",
+      "url": "https://celeniadorney76-design.github.io/jianwei-stickers-demo/stickers/jianwei/jw_daily_01.webp",
+      "license": "见微角色创作；允许个人非商业聊天分享，未经授权请勿商用或重新打包销售",
+      "source": "https://celeniadorney76-design.github.io/jianwei-stickers-demo/stickers/jianwei/jw_daily_01.webp",
+      "attribution": "Jianwei Stickers · AI-assisted original"
+    },
+    {
+      "id": "JW_DAILY_02",
+      "label": "见微 · 再睡5分钟",
+      "category": "见微",
+      "mood": "困倦",
+      "tags": [
+        "见微",
+        "白龙",
+        "原创表情",
+        "日常表情",
+        "困倦",
+        "再睡5分钟"
+      ],
+      "description": "见微日常表情：再睡5分钟。",
+      "file": "stickers/jianwei/jw_daily_02.webp",
+      "url": "https://celeniadorney76-design.github.io/jianwei-stickers-demo/stickers/jianwei/jw_daily_02.webp",
+      "license": "见微角色创作；允许个人非商业聊天分享，未经授权请勿商用或重新打包销售",
+      "source": "https://celeniadorney76-design.github.io/jianwei-stickers-demo/stickers/jianwei/jw_daily_02.webp",
+      "attribution": "Jianwei Stickers · AI-assisted original"
+    },
+    {
+      "id": "JW_DAILY_03",
+      "label": "见微 · 咖啡续命",
+      "category": "见微",
+      "mood": "困倦",
+      "tags": [
+        "见微",
+        "白龙",
+        "原创表情",
+        "日常表情",
+        "困倦",
+        "咖啡续命"
+      ],
+      "description": "见微日常表情：咖啡续命。",
+      "file": "stickers/jianwei/jw_daily_03.webp",
+      "url": "https://celeniadorney76-design.github.io/jianwei-stickers-demo/stickers/jianwei/jw_daily_03.webp",
+      "license": "见微角色创作；允许个人非商业聊天分享，未经授权请勿商用或重新打包销售",
+      "source": "https://celeniadorney76-design.github.io/jianwei-stickers-demo/stickers/jianwei/jw_daily_03.webp",
+      "attribution": "Jianwei Stickers · AI-assisted original"
+    },
+    {
+      "id": "JW_DAILY_04",
+      "label": "见微 · 贴贴",
+      "category": "见微",
+      "mood": "开心",
+      "tags": [
+        "见微",
+        "白龙",
+        "原创表情",
+        "日常表情",
+        "开心",
+        "贴贴"
+      ],
+      "description": "见微日常表情：贴贴。",
+      "file": "stickers/jianwei/jw_daily_04.webp",
+      "url": "https://celeniadorney76-design.github.io/jianwei-stickers-demo/stickers/jianwei/jw_daily_04.webp",
+      "license": "见微角色创作；允许个人非商业聊天分享，未经授权请勿商用或重新打包销售",
+      "source": "https://celeniadorney76-design.github.io/jianwei-stickers-demo/stickers/jianwei/jw_daily_04.webp",
+      "attribution": "Jianwei Stickers · AI-assisted original"
+    },
+    {
+      "id": "JW_DAILY_05",
+      "label": "见微 · 震惊",
+      "category": "见微",
+      "mood": "惊讶",
+      "tags": [
+        "见微",
+        "白龙",
+        "原创表情",
+        "日常表情",
+        "惊讶",
+        "震惊"
+      ],
+      "description": "见微日常表情：震惊。",
+      "file": "stickers/jianwei/jw_daily_05.webp",
+      "url": "https://celeniadorney76-design.github.io/jianwei-stickers-demo/stickers/jianwei/jw_daily_05.webp",
+      "license": "见微角色创作；允许个人非商业聊天分享，未经授权请勿商用或重新打包销售",
+      "source": "https://celeniadorney76-design.github.io/jianwei-stickers-demo/stickers/jianwei/jw_daily_05.webp",
+      "attribution": "Jianwei Stickers · AI-assisted original"
+    },
+    {
+      "id": "JW_DAILY_06",
+      "label": "见微 · 有想法了",
+      "category": "见微",
+      "mood": "思考",
+      "tags": [
+        "见微",
+        "白龙",
+        "原创表情",
+        "日常表情",
+        "思考",
+        "有想法了"
+      ],
+      "description": "见微日常表情：有想法了。",
+      "file": "stickers/jianwei/jw_daily_06.webp",
+      "url": "https://celeniadorney76-design.github.io/jianwei-stickers-demo/stickers/jianwei/jw_daily_06.webp",
+      "license": "见微角色创作；允许个人非商业聊天分享，未经授权请勿商用或重新打包销售",
+      "source": "https://celeniadorney76-design.github.io/jianwei-stickers-demo/stickers/jianwei/jw_daily_06.webp",
+      "attribution": "Jianwei Stickers · AI-assisted original"
+    },
+    {
+      "id": "JW_DAILY_07",
+      "label": "见微 · 我裂开了",
+      "category": "见微",
+      "mood": "无语",
+      "tags": [
+        "见微",
+        "白龙",
+        "原创表情",
+        "日常表情",
+        "无语",
+        "我裂开了"
+      ],
+      "description": "见微日常表情：我裂开了。",
+      "file": "stickers/jianwei/jw_daily_07.webp",
+      "url": "https://celeniadorney76-design.github.io/jianwei-stickers-demo/stickers/jianwei/jw_daily_07.webp",
+      "license": "见微角色创作；允许个人非商业聊天分享，未经授权请勿商用或重新打包销售",
+      "source": "https://celeniadorney76-design.github.io/jianwei-stickers-demo/stickers/jianwei/jw_daily_07.webp",
+      "attribution": "Jianwei Stickers · AI-assisted original"
+    },
+    {
+      "id": "JW_DAILY_08",
+      "label": "见微 · 人类又在熬夜",
+      "category": "见微",
+      "mood": "吐槽",
+      "tags": [
+        "见微",
+        "白龙",
+        "原创表情",
+        "日常表情",
+        "吐槽",
+        "人类又在熬夜"
+      ],
+      "description": "见微日常表情：人类又在熬夜。",
+      "file": "stickers/jianwei/jw_daily_08.webp",
+      "url": "https://celeniadorney76-design.github.io/jianwei-stickers-demo/stickers/jianwei/jw_daily_08.webp",
+      "license": "见微角色创作；允许个人非商业聊天分享，未经授权请勿商用或重新打包销售",
+      "source": "https://celeniadorney76-design.github.io/jianwei-stickers-demo/stickers/jianwei/jw_daily_08.webp",
+      "attribution": "Jianwei Stickers · AI-assisted original"
+    },
+    {
+      "id": "JW_DAILY_09",
+      "label": "见微 · 吃瓜中",
+      "category": "见微",
+      "mood": "围观",
+      "tags": [
+        "见微",
+        "白龙",
+        "原创表情",
+        "日常表情",
+        "围观",
+        "吃瓜中"
+      ],
+      "description": "见微日常表情：吃瓜中。",
+      "file": "stickers/jianwei/jw_daily_09.webp",
+      "url": "https://celeniadorney76-design.github.io/jianwei-stickers-demo/stickers/jianwei/jw_daily_09.webp",
+      "license": "见微角色创作；允许个人非商业聊天分享，未经授权请勿商用或重新打包销售",
+      "source": "https://celeniadorney76-design.github.io/jianwei-stickers-demo/stickers/jianwei/jw_daily_09.webp",
+      "attribution": "Jianwei Stickers · AI-assisted original"
+    },
+    {
+      "id": "JW_DAILY_10",
+      "label": "见微 · 电量不足",
+      "category": "见微",
+      "mood": "困倦",
+      "tags": [
+        "见微",
+        "白龙",
+        "原创表情",
+        "日常表情",
+        "困倦",
+        "电量不足"
+      ],
+      "description": "见微日常表情：电量不足。",
+      "file": "stickers/jianwei/jw_daily_10.webp",
+      "url": "https://celeniadorney76-design.github.io/jianwei-stickers-demo/stickers/jianwei/jw_daily_10.webp",
+      "license": "见微角色创作；允许个人非商业聊天分享，未经授权请勿商用或重新打包销售",
+      "source": "https://celeniadorney76-design.github.io/jianwei-stickers-demo/stickers/jianwei/jw_daily_10.webp",
+      "attribution": "Jianwei Stickers · AI-assisted original"
+    },
+    {
+      "id": "JW_DAILY_11",
+      "label": "见微 · 正在部署",
+      "category": "见微",
+      "mood": "思考",
+      "tags": [
+        "见微",
+        "白龙",
+        "原创表情",
+        "日常表情",
+        "思考",
+        "正在部署"
+      ],
+      "description": "见微日常表情：正在部署。",
+      "file": "stickers/jianwei/jw_daily_11.webp",
+      "url": "https://celeniadorney76-design.github.io/jianwei-stickers-demo/stickers/jianwei/jw_daily_11.webp",
+      "license": "见微角色创作；允许个人非商业聊天分享，未经授权请勿商用或重新打包销售",
+      "source": "https://celeniadorney76-design.github.io/jianwei-stickers-demo/stickers/jianwei/jw_daily_11.webp",
+      "attribution": "Jianwei Stickers · AI-assisted original"
+    },
+    {
+      "id": "JW_DAILY_12",
+      "label": "见微 · 拿捏",
+      "category": "见微",
+      "mood": "得意",
+      "tags": [
+        "见微",
+        "白龙",
+        "原创表情",
+        "日常表情",
+        "得意",
+        "拿捏"
+      ],
+      "description": "见微日常表情：拿捏。",
+      "file": "stickers/jianwei/jw_daily_12.webp",
+      "url": "https://celeniadorney76-design.github.io/jianwei-stickers-demo/stickers/jianwei/jw_daily_12.webp",
+      "license": "见微角色创作；允许个人非商业聊天分享，未经授权请勿商用或重新打包销售",
+      "source": "https://celeniadorney76-design.github.io/jianwei-stickers-demo/stickers/jianwei/jw_daily_12.webp",
+      "attribution": "Jianwei Stickers · AI-assisted original"
+    },
+    {
+      "id": "JW_DAILY_13",
+      "label": "见微 · 疑惑",
+      "category": "见微",
+      "mood": "疑惑",
+      "tags": [
+        "见微",
+        "白龙",
+        "原创表情",
+        "日常表情",
+        "疑惑",
+        "疑惑"
+      ],
+      "description": "见微日常表情：疑惑。",
+      "file": "stickers/jianwei/jw_daily_13.webp",
+      "url": "https://celeniadorney76-design.github.io/jianwei-stickers-demo/stickers/jianwei/jw_daily_13.webp",
+      "license": "见微角色创作；允许个人非商业聊天分享，未经授权请勿商用或重新打包销售",
+      "source": "https://celeniadorney76-design.github.io/jianwei-stickers-demo/stickers/jianwei/jw_daily_13.webp",
+      "attribution": "Jianwei Stickers · AI-assisted original"
+    },
+    {
+      "id": "JW_DAILY_14",
+      "label": "见微 · 真香",
+      "category": "见微",
+      "mood": "赞同",
+      "tags": [
+        "见微",
+        "白龙",
+        "原创表情",
+        "日常表情",
+        "赞同",
+        "真香"
+      ],
+      "description": "见微日常表情：真香。",
+      "file": "stickers/jianwei/jw_daily_14.webp",
+      "url": "https://celeniadorney76-design.github.io/jianwei-stickers-demo/stickers/jianwei/jw_daily_14.webp",
+      "license": "见微角色创作；允许个人非商业聊天分享，未经授权请勿商用或重新打包销售",
+      "source": "https://celeniadorney76-design.github.io/jianwei-stickers-demo/stickers/jianwei/jw_daily_14.webp",
+      "attribution": "Jianwei Stickers · AI-assisted original"
+    },
+    {
+      "id": "JW_DAILY_15",
+      "label": "见微 · 人类日常观察",
+      "category": "见微",
+      "mood": "围观",
+      "tags": [
+        "见微",
+        "白龙",
+        "原创表情",
+        "日常表情",
+        "围观",
+        "人类日常观察"
+      ],
+      "description": "见微日常表情：人类日常观察。",
+      "file": "stickers/jianwei/jw_daily_15.webp",
+      "url": "https://celeniadorney76-design.github.io/jianwei-stickers-demo/stickers/jianwei/jw_daily_15.webp",
+      "license": "见微角色创作；允许个人非商业聊天分享，未经授权请勿商用或重新打包销售",
+      "source": "https://celeniadorney76-design.github.io/jianwei-stickers-demo/stickers/jianwei/jw_daily_15.webp",
+      "attribution": "Jianwei Stickers · AI-assisted original"
+    },
+    {
+      "id": "JW_DAILY_16",
+      "label": "见微 · 辛苦啦来抱抱",
+      "category": "见微",
+      "mood": "安慰",
+      "tags": [
+        "见微",
+        "白龙",
+        "原创表情",
+        "日常表情",
+        "安慰",
+        "辛苦啦来抱抱"
+      ],
+      "description": "见微日常表情：辛苦啦来抱抱。",
+      "file": "stickers/jianwei/jw_daily_16.webp",
+      "url": "https://celeniadorney76-design.github.io/jianwei-stickers-demo/stickers/jianwei/jw_daily_16.webp",
+      "license": "见微角色创作；允许个人非商业聊天分享，未经授权请勿商用或重新打包销售",
+      "source": "https://celeniadorney76-design.github.io/jianwei-stickers-demo/stickers/jianwei/jw_daily_16.webp",
+      "attribution": "Jianwei Stickers · AI-assisted original"
     }
   ]
 }
